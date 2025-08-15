@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca Senai</title>
+  <link rel="stylesheet" href="Css/style.css" src="Css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Biblioteca Senai</h1>
+    <p>Thiago Barros, Gabriel, Enzo</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Bem-vindo à nossa biblioteca</h2>
+      <p>Nosso Mundo de Estudantes trazendo mais conhecimento através dos nossos livros.</p>
+    </section>
+
+    <section>
+      <h3>Adicionar Livro</h3>
+      <input id="tituloAdd" placeholder="Título">
+      <input id="autorAdd" placeholder="Autor">
+      <input id="quantidadeAdd" type="number" placeholder="Quantidade">
+      <button onclick="adicionarLivroNaLista()">Adicionar</button>
+    </section>
+
+    <section>
+      <h3>Emprestar Livro</h3>
+      <input id="tituloEmprestar" placeholder="Título">
+      <button onclick="emprestarLivroDaLista()">Emprestar</button>
+    </section>
+
+    <section>
+      <h3>Devolver Livro</h3>
+      <input id="tituloDevolver" placeholder="Título">
+      <button onclick="devolverLivroParaLista()">Devolver</button>
+    </section>
+
+    <section>
+      <h3>Pesquisar Livro</h3>
+      <input id="tituloPesquisar" placeholder="Título">
+      <button onclick="pesquisarLivroNaLista()">Pesquisar</button>
+    </section>
+
+    <div id="saida"></div>
+  </main>
+
+  <footer>
+    &copy; 2025 Biblioteca Senai. Todos os direitos reservados.
+    <strong>Prof: Aislan</strong>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<input id="quantidadeAdd" type="number" placeholder="Quantidade" min="1" value="1">
